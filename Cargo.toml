@@ -1,0 +1,10 @@
+[package]
+name = "rpdp-first-10"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rpdp-api = { path = "../rpdp-api" }
+polars = { version = "=0.52.0", features = ["lazy", "json"] }
+polars-expr = { version = "=0.52.0", features = ["timezones"] }
+serde_json = "1"
